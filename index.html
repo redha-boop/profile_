@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+  <title data-i18n="title">منصة حصيف | ملف تعريفي للشركاء</title>
+  <meta name="description" content="نموذج تعريفي احترافي لمنصة حصيف للشركاء الاستراتيجيين."/>
+  <meta property="og:image" content="assets/og-image.png"/>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root{ --brand-sky:#0284c7; --brand-emerald:#059669; }
+    html { scroll-behavior: smooth; -webkit-tap-highlight-color: transparent; }
+    body { font-size: clamp(15px, 1.4vw, 18px); }
+    .container { max-width: 1200px; }
+    .card{ border-radius:1rem; background:#fff; box-shadow:0 12px 26px rgba(2,6,23,.06); }
+    .btn{ display:inline-flex; align-items:center; gap:.6rem; padding:.75rem 1.05rem; border-radius:.9rem; font-weight:700; }
+    .btn-primary{ background:var(--brand-sky); color:#fff; }
+    .btn-primary:hover{ background:#0369a1; }
+    .btn-outline{ border:1px solid #e2e8f0; background:#fff; }
+    .chip{ display:inline-flex; align-items:center; padding:.4rem .8rem; border-radius:9999px; font-size:.85rem; background:#ecfeff; color:#075985; border:1px solid #bae6fd; }
+    .kpi{ display:flex; align-items:center; gap:.75rem; padding:.9rem 1rem; border-radius:1rem; background:#f0fdfa; border:1px solid #ccfbf1; }
+    .service-item{ cursor:pointer; }
+    .service-item:hover{ background:#f1f5f9; }
+    .side{ position:sticky; top:1rem; }
+    details > summary { cursor:pointer; list-style:none; }
+    details[open] summary .chev{ transform:rotate(90deg); }
+    /* Accessibility */
+    :focus-visible { outline: 3px solid #0284c7; outline-offset: 2px; border-radius: 10px; }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+    }
+    /* Mobile helpers */
+    @media (max-width: 480px){
+      .hero-title{ font-size: 1.6rem; line-height: 1.2; }
+      .hero-sub{ font-size: .95rem; }
+      .tap-big{ padding: .9rem 1.1rem; }
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+  <!-- Header / Mobile-first Nav -->
+  <header class="relative overflow-hidden">
+    <div class="absolute inset-0 -z-10 bg-gradient-to-br from-sky-600 to-emerald-600"></div>
+    <div class="container mx-auto px-4 py-5 md:py-7">
+      <div class="flex items-center justify-between gap-3">
+        <div class="flex items-center gap-3">
+          <img src="assets/hasseef-logo.svg" alt="شعار منصة حصيف" class="w-28 h-auto rounded-lg bg-white/20 p-1 shadow" loading="lazy">
+          <div class="text-white">
+            <h1 class="hero-title text-2xl md:text-4xl font-extrabold" data-i18n="hero_h1">منصة حصيف</h1>
+            <p class="hero-sub mt-1 md:mt-2 md:text-lg opacity-95" data-i18n="hero_p">منصة تكاملية ذكية تربط الحكومة والقطاع الخاص وغير الربحي والجامعات والجهات المانحة والأفراد — لتحقيق أثر ملموس متوافق مع رؤية 2030.</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-2">
+          <button id="langAr" class="btn btn-outline tap-big" aria-label="Arabic">AR</button>
+          <button id="langEn" class="btn btn-outline tap-big" aria-label="English">EN</button>
+          <button id="navToggle" class="md:hidden btn btn-primary tap-big" aria-label="Toggle Menu">☰</button>
+        </div>
+      </div>
+      <nav id="navMenu" class="mt-4 flex flex-col md:flex-row flex-wrap gap-3 text-white md:text-white/90 md:items-center">
+        <a href="#about" class="underline/20 hover:underline tap-big" data-i18n="nav_about">عن حصيف</a>
+        <a href="#talabiya" class="underline/20 hover:underline tap-big" data-i18n="nav_talabiya">علاقة مبادرة/شركة تلبية</a>
+        <a href="#accounts" class="underline/20 hover:underline tap-big" data-i18n="nav_accounts">الحسابات</a>
+        <a href="#sponsorships" class="underline/20 hover:underline tap-big" data-i18n="nav_sponsor">الرعايات</a>
+        <a href="#faq" class="underline/20 hover:underline tap-big" data-i18n="nav_faq">الأسئلة الشائعة</a>
+        <a href="#contact" class="underline/20 hover:underline tap-big" data-i18n="nav_contact">تواصل</a>
+      </nav>
+      <div class="mt-5 grid grid-cols-2 sm:grid-cols-4 gap-3">
+        <div class="kpi"><span class="font-extrabold text-xl sm:text-2xl">6</span><span class="text-xs sm:text-sm" data-i18n="kpi1">قطاعات رئيسية</span></div>
+        <div class="kpi"><span class="font-extrabold text-xl sm:text-2xl">+200</span><span class="text-xs sm:text-sm" data-i18n="kpi2">فرصة تمويل/رعاية</span></div>
+        <div class="kpi"><span class="font-extrabold text-xl sm:text-2xl" data-i18n="kpi3a">شفافية</span><span class="text-xs sm:text-sm" data-i18n="kpi3b">تقارير أثر وKPI</span></div>
+        <div class="kpi"><span class="font-extrabold text-xl sm:text-2xl" data-i18n="kpi4a">تكامل</span><span class="text-xs sm:text-sm" data-i18n="kpi4b">محفظة رقمية & فعاليات</span></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container mx-auto px-4 py-8 md:py-12 space-y-12 md:space-y-16">
+    <section id="about" class="grid lg:grid-cols-5 gap-4 md:gap-8 items-start">
+      <div class="lg:col-span-3 card p-4 md:p-6">
+        <h2 class="text-xl md:text-2xl font-extrabold mb-2" data-i18n="about_h2">لماذا حصيف؟</h2>
+        <p class="leading-8 text-[.95rem]" data-i18n="about_p">
+          حصيف يمكّن الشراكات والتمويل وإدارة المشاريع والفعاليات، ويوحد الوظائف: التوظيف والتطوع والتدريب والمرافق والتقارير ولوحة مؤشرات مرتبطة برؤية 2030.
+        </p>
+        <ul class="grid grid-cols-2 sm:grid-cols-4 gap-2 md:gap-3 mt-4 text-sm">
+          <li class="chip">اشتراكات سنوية</li>
+          <li class="chip">رعايات وتمويل</li>
+          <li class="chip">تقارير أثر لحظية</li>
+          <li class="chip">محفظة رقمية</li>
+        </ul>
+      </div>
+      <aside class="lg:col-span-2 card p-4 md:p-6">
+        <h3 class="font-bold text-lg mb-2" data-i18n="about_call_h3">دعوة القيادة والشركاء</h3>
+        <p class="text-sm leading-7" data-i18n="about_call_p">
+          تنطلق حصيف كاستجابة مجتمعية واعية لدعوة القيادة للعمل معًا لتحقيق مستهدفات رؤية المملكة 2030، عبر نموذج عمل وطني يفعّل تكامل القطاعات ويزيد فاعلية الحكومة ويرفع جودة الأثر.
+        </p>
+        <a href="#contact" class="btn btn-primary mt-3 md:mt-4 tap-big" data-i18n="about_call_cta">طلب اجتماع تعريفي</a>
+      </aside>
+    </section>
+
+    <section id="talabiya" class="grid lg:grid-cols-3 gap-4 md:gap-8 items-start">
+      <div class="card p-4 md:p-6 lg:col-span-2">
+        <h2 class="text-xl md:text-2xl font-extrabold mb-2">مبادرة تلبية & شركة تلبية — علاقتنا بالمشروع</h2>
+        <ul class="list-disc pr-5 space-y-2 text-sm leading-7">
+          <li><b>مبادرة تلبية</b>: إطار وطني للتكامل التنموي؛ برنامجها التشغيلي “حصيف” يمكّن الحلول علميًا وتنفيذيًا.</li>
+          <li><b>شركة تلبية للبحث والتطوير</b>: الحاضنة التنفيذية لحصيف، مسؤولة عن الحوكمة وإدارة الشراكات والتطوير والتشغيل.</li>
+          <li>تتكامل الأدوار لضمان الاستدامة: تمكين الشراكات، تسويق الحلول، قياس الأثر، وجذب الرعايات والتمويل.</li>
+        </ul>
+      </div>
+      <aside class="card p-4 md:p-6">
+        <h3 class="font-bold mb-2">قيمة مضافة للشركاء</h3>
+        <ul class="space-y-2 text-sm">
+          <li>نافذة موحّدة للمشاريع والحلول.</li>
+          <li>تقارير أثر وربط مباشر برؤية 2030.</li>
+          <li>سرعة تنفيذ وشفافية تمويل.</li>
+          <li>حوكمة ومعايير جودة متسقة.</li>
+        </ul>
+      </aside>
+    </section>
+
+    <!-- Accounts + Inspector -->
+    <section id="accounts" class="grid lg:grid-cols-5 gap-4 md:gap-8 items-start">
+      <div class="lg:col-span-3">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-3 md:mb-4">
+          <h2 class="text-xl md:text-2xl font-extrabold">الحسابات والخدمات</h2>
+          <div class="flex gap-2 w-full sm:w-auto">
+            <input id="search" class="border rounded-xl px-4 py-3 w-full sm:w-72" placeholder="ابحث عن خدمة…" />
+            <select id="filter" class="border rounded-xl px-3 py-3">
+              <option value="all">كل الحسابات</option>
+            </select>
+          </div>
+        </div>
+        <div id="cards" class="grid sm:grid-cols-2 gap-3 md:gap-4"></div>
+      </div>
+      <aside class="lg:col-span-2 card p-4 md:p-6 side" id="inspector">
+        <h3 class="font-extrabold text-lg">شرح الخدمة</h3>
+        <p class="text-sm text-slate-500">اختر خدمة من القائمة لعرض وصفها وأهدافها.</p>
+        <div id="serviceDetail" class="mt-4 space-y-3 hidden">
+          <div><span class="text-xs text-slate-500">الحساب</span><div id="svcAccount" class="font-bold"></div></div>
+          <div><span class="text-xs text-slate-500">الخدمة</span><div id="svcTitle" class="font-bold"></div></div>
+          <div><span class="text-xs text-slate-500">الوصف المختصر</span><p id="svcDesc" class="text-sm leading-7"></p></div>
+          <div><span class="text-xs text-slate-500">الأهداف</span><ul id="svcGoals" class="list-disc pr-5 text-sm space-y-1"></ul></div>
+          <div class="pt-2"><a href="#contact" class="btn btn-primary tap-big">طلب تفعيل الخدمة</a></div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Sponsorships -->
+    <section id="sponsorships" class="">
+      <h2 class="text-xl md:text-2xl font-extrabold mb-2 md:mb-4">الرعايات</h2>
+      <p class="text-sm mb-3 md:mb-4">حزم رعاية مرنة للمنصة والملتقيات والمحتوى الرقمي والتقارير السنوية.</p>
+      <div id="spGrid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3 md:gap-4"></div>
+      <p class="text-xs text-slate-500 mt-2">* يمكن تخصيص الحزم بما يتوافق مع أولويات الشريك.</p>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="card p-4 md:p-6">
+      <h2 class="text-xl md:text-2xl font-extrabold mb-2">الأسئلة الشائعة</h2>
+      <div id="faqList" class="space-y-2"></div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="card p-4 md:p-6">
+      <h2 class="text-xl md:text-2xl font-extrabold mb-2">تواصل للشراكات</h2>
+      <form class="grid md:grid-cols-3 gap-3" onsubmit="event.preventDefault(); alert('تم استلام طلبك.'); this.reset();">
+        <input required placeholder="الاسم" class="border rounded-xl px-4 py-3">
+        <input required type="email" placeholder="البريد الإلكتروني" class="border rounded-xl px-4 py-3">
+        <input required placeholder="الجهة" class="border rounded-xl px-4 py-3">
+        <textarea placeholder="رسالتك" class="md:col-span-3 border rounded-xl px-4 py-3" rows="4"></textarea>
+        <button class="md:col-span-3 btn btn-primary tap-big">إرسال</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="py-10 text-center text-sm text-slate-500">© منصة حصيف — جميع الحقوق محفوظة</footer>
+
+  <script>
+    // Mobile nav toggle
+    const navToggle = document.getElementById('navToggle');
+    const navMenu = document.getElementById('navMenu');
+    if(navToggle){
+      navToggle.addEventListener('click', ()=> {
+        navMenu.classList.toggle('hidden');
+      });
+      // Start hidden on small screens
+      if (window.matchMedia('(max-width: 768px)').matches) navMenu.classList.add('hidden');
+      window.addEventListener('resize', ()=> {
+        if (window.innerWidth >= 768) navMenu.classList.remove('hidden');
+      });
+    }
+
+    // i18n simplified (AR default)
+    const i18n = {
+      ar: { nav_about:"عن حصيف", nav_talabiya:"علاقة مبادرة/شركة تلبية", nav_accounts:"الحسابات", nav_sponsor:"الرعايات", nav_faq:"الأسئلة الشائعة", nav_contact:"تواصل", hero_h1:"منصة حصيف", hero_p:"منصة تكاملية ذكية تربط الحكومة والقطاع الخاص وغير الربحي والجامعات والجهات المانحة والأفراد — لتحقيق أثر ملموس متوافق مع رؤية 2030.", about_h2:"لماذا حصيف؟", about_call_h3:"دعوة القيادة والشركاء", about_call_p:"تنطلق حصيف كاستجابة مجتمعية واعية لدعوة القيادة للعمل معًا لتحقيق مستهدفات رؤية المملكة 2030، عبر نموذج عمل وطني يفعّل تكامل القطاعات ويزيد فاعلية الحكومة ويرفع جودة الأثر.", about_call_cta:"طلب اجتماع تعريفي" },
+      en: { nav_about:"About", nav_talabiya:"Talabiya Relationship", nav_accounts:"Accounts", nav_sponsor:"Sponsorships", nav_faq:"FAQ", nav_contact:"Contact", hero_h1:"Hasseef Platform", hero_p:"An integrated platform connecting Government, Private Sector, Nonprofit, Universities, Funders, and Individuals to deliver measurable impact aligned with Vision 2030.", about_h2:"Why Hasseef?", about_call_h3:"Leadership & Partners Call", about_call_p:"Hasseef emerges as a national response to leadership’s call to work together toward Vision 2030—activating cross-sector integration, government effectiveness, and measurable impact.", about_call_cta:"Book a briefing" }
+    };
+    const langAr = document.getElementById('langAr');
+    const langEn = document.getElementById('langEn');
+    function setLang(lang){
+      const dict = i18n[lang]; if(!dict) return;
+      document.documentElement.lang = lang === 'ar' ? 'ar' : 'en';
+      document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+      Object.entries(dict).forEach(([k,v])=> {
+        document.querySelectorAll(`[data-i18n="${k}"]`).forEach(el => el.textContent = v);
+      });
+    }
+    if(langAr) langAr.addEventListener('click', ()=> setLang('ar'));
+    if(langEn) langEn.addEventListener('click', ()=> setLang('en'));
+
+    // Data
+    const data = [
+      { key:"government", title:"القطاع الحكومي",
+        services:[
+          {t:"إدارة المشاريع", d:"تخطيط، تمويل، متابعة التنفيذ وربط مؤشرات الأداء بالأثر.", g:["تسريع الإنجاز","رفع كفاءة الإنفاق","شفافية التقدم"]},
+          {t:"إدارة الفعاليات والمتحدثين", d:"بوابة موحدة للفعاليات والمتحدثين والموافقات.", g:["تيسير الإجراءات","تحسين جودة المحتوى","توثيق الأثر"]},
+          {t:"طلب الحلول التنموية", d:"لوحة طلبات للحلول من القطاعات والجامعات والأفراد.", g:["ابتكار مفتوح","تقليل تكرار الجهود","حلول قابلة للقياس"]},
+          {t:"المحفظة الرقمية", d:"تحصيل/صرف التمويل والرعايات بأثر مالي لحظي.", g:["حوكمة مالية","تقليل التعثر","تتبع الإنفاق"]},
+          {t:"التوظيف والتدريب والتطوع", d:"جذب موارد بشرية وفق الاحتياج لكل مبادرة.", g:["رفع التوطين","تمكين الشباب","استدامة المبادرات"]},
+          {t:"تقارير الأداء وربط 2030", d:"لوحة إدارة أداء مرتبطة بأهداف الرؤية.", g:["مواءمة استراتيجية","قرارات مبنية على بيانات","إدارة محفظة"]},
+        ]},
+      { key:"emirate", title:"الإمارة / المنطقة",
+        services:[
+          {t:"تقارير النشاط الإقليمي", d:"رصد شامل للمشاريع والتمويل والوظائف والتطوع والفعاليات.", g:["صورة موحدة","توجيه الدعم","توازن تنموي"]},
+          {t:"طلب رعاية سمو الأمير", d:"مسار رسمي لطلب ودعم رعاية المبادرات ذات الأثر.", g:["تعزيز الحضور","رفع القيمة الاتصالية","تحفيز الشراكات"]},
+          {t:"إدارة المحافل", d:"منصة لإدارة ملتقيات تعريفية واستثمارية بقياس أثر.", g:["تعظيم الأثر","جذب رعاة","توليد فرص"]},
+          {t:"محفظة وتمويل", d:"إدارة تمويل المبادرات الإقليمية وتتبع الصرف.", g:["شفافية","استجابة سريعة","حوكمة"]},
+        ]},
+      { key:"private", title:"القطاع الخاص",
+        services:[
+          {t:"المسؤولية الاجتماعية", d:"برمجة محفظة مشاريع متوافقة مع أولويات المنطقة والرؤية.", g:["أثر قابل للقياس","تحسين السمعة","اتصال حكومي فعّال"]},
+          {t:"فرص الاستثمار والاكتتاب", d:"مشاريع استثمارية/اشتراكات مع تقارير أداء ومخاطر.", g:["تنويع استثماري","شفافية","توافق تنظيمي"]},
+          {t:"الحلول للجهات", d:"تقديم عروض حلول للجهات الحكومية وغير الربحية.", g:["فتح أسواق","تسريع التعاقد","مواءمة الاحتياج"]},
+          {t:"المرافق والفعاليات", d:"تأجير/استئجار مرافق وإدارة فعاليات الشركة.", g:["تعظيم الاستفادة","تقليل التكاليف","تجربة موحدة"]},
+        ]},
+      { key:"nonprofit", title:"القطاع غير الربحي",
+        services:[
+          {t:"إدارة المشاريع والتبرعات", d:"تخطيط وجمع وإدارة التبرعات مع تقارير أثر.", g:["تنويع مصادر","موثوقية","استدامة"]},
+          {t:"إدارة التطوع", d:"جدولة وتوثيق ساعات التطوع وربطها بالمنصات الرسمية.", g:["رفع الجاهزية","تحفيز المتطوعين","تقارير دقيقة"]},
+          {t:"الاستشارات العلمية", d:"ربط مع الجامعات لتمكين البعد العلمي للمشاريع.", g:["رفع الجودة","تقليل الهدر","اعتماد منهجي"]},
+          {t:"المرافق والفعاليات", d:"مرافق وفعاليات للبرامج المجتمعية.", g:["تمكين الوصول","تعظيم الأثر","تقليل التكلفة"]},
+        ]},
+      { key:"university", title:"الجامعات",
+        services:[
+          {t:"الوظيفة الثالثة", d:"تمكين مساهمة الجامعة بمشاريع ذات أثر وقياس المخرجات.", g:["تعزيز الدور المجتمعي","قيمة للمنطقة","شراكات نوعية"]},
+          {t:"التدريب التعاوني", d:"قنوات موثوقة لفرص تدريب الطلاب.", g:["مواءمة المهارات","فرص توظيف","شبكات"]},
+          {t:"الاستشارات والبحوث", d:"تسويق الاستشارات والأبحاث وربطها بالاحتياج.", g:["تحويل المعرفة لقيمة","دخل مستدام","حلول تطبيقية"]},
+          {t:"المرافق والفعاليات", d:"استثمار مرافق الجامعة وتعزيز حضورها.", g:["إيراد إضافي","تعزيز العلامة","شراكات"]},
+        ]},
+      { key:"individual", title:"الأفراد",
+        services:[
+          {t:"الوظائف والتدريب", d:"اقتراحات ذكية لفرص تتوافق مع ميولك ومهاراتك.", g:["تحسين المطابقة","تسريع التوظيف","بناء الخبرة"]},
+          {t:"الاستثمار/المحفظة", d:"اشتراكات واستثمارات صغيرة بمخاطر واضحة.", g:["تمكين مالي","شفافية","تعلم استثماري"]},
+          {t:"فحص الميول والتوصيات", d:"ملف ذكي يقترح مسارات وفرص.", g:["وضوح المسار","تحفيز التطور","اختيارات أفضل"]},
+          {t:"المحافل والشهادات", d:"حضور فعاليات موثقة وشهادات رقمية.", g:["سيرة موثقة","شبكات علاقات","تعلم مستمر"]},
+        ]},
+      { key:"trainers", title:"المدربون ومراكز التدريب",
+        services:[
+          {t:"إدارة الدورات", d:"تصميم وتسويق الدورات وإدارة التسجيل والشهادات.", g:["إيراد أعلى","كفاءة تشغيلية","سمعة مهنية"]},
+          {t:"التحصيل والمحفظة", d:"تحصيل فواتير الدورات ومراقبة الدخل.", g:["سيولة أفضل","تقليل التعثر","تقارير مالية"]},
+          {t:"طلبات تدريب من الجهات", d:"تلقي طلبات تدريب موجهة وفق الاحتياج.", g:["توسيع العملاء","مواءمة المحتوى","توثيق الأثر"]},
+        ]},
+      { key:"funders", title:"الجهات التمويلية والمانحون",
+        services:[
+          {t:"لوحة فرص التمويل", d:"مشاريع مصنّفة حسب الأثر والجاهزية.", g:["انتقاء ذكي","تقليل المخاطر","توازن المحفظة"]},
+          {t:"تقارير الأثر", d:"متابعة الأثر التنموي والمالي للمشاريع.", g:["شفافية","حوكمة","تعلم مؤسسي"]},
+          {t:"رعايات موجهة", d:"رعايات لمبادرات ذات أثر إعلامي ومجتمعي.", g:["تعزيز السمعة","تحقيق أهداف CSR","ارتباط بالرؤية"]},
+        ]},
+    ];
+
+    const sponsorships = [
+      { tier:"شريك استراتيجي", amount:"1,000,000+ ريال", benefits:["ذكر دائم في الواجهة ومواد الاتصال","رعاية الملتقيات الوطنية","تقارير أثر مخصصة","مقاعد في المجلس الاستشاري"]},
+      { tier:"شريك ذهبي", amount:"350,000–900,000 ريال", benefits:["ذكر في الواجهة","رعاية محفل أو محتوى رقمي","تقارير فصلية","استضافة ورش مشتركة"]},
+      { tier:"شريك فضي", amount:"120,000–300,000 ريال", benefits:["ذكر في صفحات داخلية","دعم مبادرة محددة","بطاقات دعوة","شهادة شكر رقمية"]},
+      { tier:"رعاية محتوى/تقارير", amount:"50,000–150,000 ريال", benefits:["وضع الشعار على التقرير/السلسلة","فقرة تعريفية","تقارير أثر"]},
+    ];
+    const faq = [
+      {q:"هل يمكن تخصيص الخدمات حسب احتياج الجهة؟", a:"نعم، يتم تفعيل وحدات محددة حسب الأهداف، مع تكوين سير العمل والتقارير وفقًا لذلك."},
+      {q:"كيف تُقاس الأثر والشفافية؟", a:"عبر لوحة مؤشرات مرتبطة بأهداف الرؤية ومؤشرات أداء لكل مشروع، مع تقارير دورية وآنية."},
+      {q:"آلية التمويل والرعايات؟", a:"محفظة رقمية وحوكمة صرف وتوثيق للمخرجات، مع قنوات رعايات للمحافل والمحتوى والتقارير."},
+      {q:"هل تدعمون الربط مع منصات حكومية؟", a:"نعم، عبر تكاملات API وفق الأطر التنظيمية وسياسة الخصوصية."}
+    ];
+
+    // Populate accounts
+    const filter = document.getElementById('filter');
+    data.forEach(a => { const op=document.createElement('option'); op.value=a.key; op.textContent=a.title; filter.appendChild(op); });
+    function renderCards(q=""){
+      const wrap = document.getElementById('cards'); wrap.innerHTML="";
+      const sel = filter.value; const query = q.trim();
+      data.filter(a => sel==="all" || a.key===sel).forEach(a => {
+        const card = document.createElement('article'); card.className="card p-4";
+        const list = a.services.filter(s => !query || (s.t.includes(query) || s.d.includes(query)))
+          .map(s => `<li class="service-item rounded-lg px-3 py-3" tabindex="0" role="button" aria-label="فتح تفاصيل الخدمة" data-account="${a.title}" data-title="${s.t}" data-desc="${s.d}" data-goals='${JSON.stringify(s.g)}'>
+              <div class="font-bold text-sm">${s.t}</div>
+              <div class="text-xs text-slate-500">${s.d}</div>
+            </li>`).join("");
+        card.innerHTML = `<h3 class="font-bold mb-2">${a.title}</h3><ul class="space-y-2">${list || '<li class="text-xs text-slate-400">لا توجد نتائج مطابقة.</li>'}</ul>`;
+        wrap.appendChild(card);
+      });
+      bindServiceClicks();
+    }
+
+    function bindServiceClicks(){
+      function openDetail(el){
+        const acc = el.getAttribute('data-account');
+        const title = el.getAttribute('data-title');
+        const desc = el.getAttribute('data-desc');
+        const goals = JSON.parse(el.getAttribute('data-goals'));
+        document.getElementById('svcAccount').textContent = acc;
+        document.getElementById('svcTitle').textContent = title;
+        document.getElementById('svcDesc').textContent = desc;
+        const ul = document.getElementById('svcGoals'); ul.innerHTML="";
+        goals.forEach(g => { const li=document.createElement('li'); li.textContent=g; ul.appendChild(li); });
+        document.getElementById('serviceDetail').classList.remove('hidden');
+        document.getElementById('inspector').scrollIntoView({behavior:'smooth', block:'start'});
+      }
+      document.querySelectorAll('.service-item').forEach(el => {
+        el.addEventListener('click', ()=> openDetail(el));
+        el.addEventListener('keypress', (e)=> { if(e.key === 'Enter' || e.key === ' ') openDetail(el); });
+      });
+    }
+
+    // Sponsorships
+    function renderSponsorships(){
+      const wrap = document.getElementById('spGrid'); wrap.innerHTML="";
+      sponsorships.forEach(s => {
+        const el = document.createElement('div'); el.className="card p-4";
+        el.innerHTML = `<div class="font-bold">${s.tier}</div>
+                        <div class="text-emerald-700 font-extrabold mt-1">${s.amount}</div>
+                        <ul class="list-disc pr-5 text-sm mt-2">${s.benefits.map(b=>`<li>${b}</li>`).join('')}</ul>
+                        <a class="btn btn-primary mt-3 tap-big" href="#contact">ابدأ الرعاية</a>`;
+        wrap.appendChild(el);
+      });
+    }
+
+    // FAQ
+    function renderFAQ(){
+      const w = document.getElementById('faqList'); w.innerHTML="";
+      faq.forEach((f,i)=>{
+        const el = document.createElement('details'); el.className="p-4 border rounded-xl bg-white";
+        el.innerHTML = `<summary class="flex items-center justify-between select-none">
+            <span class="font-bold">${f.q}</span>
+            <span class="chev transition">›</span>
+          </summary>
+          <p class="mt-2 text-sm text-slate-600">${f.a}</p>`;
+        w.appendChild(el);
+      });
+    }
+
+    // Init
+    renderCards(); renderSponsorships(); renderFAQ();
+    document.getElementById('search').addEventListener('input', e=> renderCards(e.target.value));
+    filter.addEventListener('change', ()=> renderCards(document.getElementById('search').value));
+  </script>
+</body>
+</html>
